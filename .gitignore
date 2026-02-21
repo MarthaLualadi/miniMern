@@ -1,0 +1,6 @@
+node_module/
+npm-debug.log
+.env
+logs
+*.logs
+dist/
